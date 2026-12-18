@@ -62,6 +62,7 @@ java_binary_host {
     java_resource_dirs: ["core/src/main/resources"],
     runtime_host_tool_deps: [
         "basename",
+        "bash",
         "dirname",
         "expr",
         "ls",

@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 #
 # Copyright (C) 2025 The Android Open Source Project
 #
@@ -19,7 +19,7 @@
 
 prog="$0"
 while [ -h "${prog}" ]; do
-    fullprog=`/bin/ls -ld "${prog}"`
+    fullprog=`ls -ld "${prog}"`
     fullprog=`expr "${fullprog}" : ".* -> \(.*\)$"`
     if expr "x${fullprog}" : 'x/' >/dev/null; then
         prog="${fullprog}"
